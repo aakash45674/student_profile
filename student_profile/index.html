@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <button id="darkModeToggle" class="toggle-btn">Toggle Dark Mode</button>
+
+    <header>
+        <h1>Student Profile</h1>
+        <h2 id="studentName">Akash Behera</h2>
+    </header>
+
+    <main>
+        <section class="profile-image-section">
+            <img src="https://via.placeholder.com/150" alt="Profile picture of John Doe" class="profile-img">
+        </section>
+
+        <section class="about-me">
+            <h3>About Me</h3>
+            <p><strong>Name:</strong> Akash Behera</p>
+            <p><strong>Class:</strong> Bachelor Computer Application</p>
+            <p><strong>Hobbies:</strong> Coding, Reading Sci-Fi, Listning to Music and Photography.</p>
+        </section>
+
+        <section class="subjects">
+            <h3>Subjects</h3>
+            <ul>
+                <li>Python Programming</li>
+                <li>Web Development</li>
+                <li>Data Structures</li>
+                <li>C Programming</li>
+                <li>CPP</li>
+            </ul>
+        </section>
+
+        <section class="goals">
+            <h3>My Goals</h3>
+            <ol>
+                <li>Master HTML, CSS, and JavaScript.</li>
+                <li>Build a full-stack web application.</li>
+                <li>Contribute to an open-source project.</li>
+            </ol>
+        </section>
+
+        <section class="marks">
+            <h3>Marks Table</h3>
+            <table id="marksTable">
+                <thead>
+                    <tr>
+                        <th>Subject</th>
+                        <th>Marks</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Web Development</td>
+                        <td class="mark-value">95</td>
+                    </tr>
+                    <tr>
+                        <td>Data Structures</td>
+                        <td class="mark-value">88</td>
+                    </tr>
+                    <tr>
+                        <td>CPP</td>
+                        <td class="mark-value">92</td>
+                    </tr>
+                </tbody>
+            </table>
+            <p id="averageMarksDisplay"><strong>Average:</strong> <span></span></p>
+        </section>
+
+        <section class="favorite-site">
+            <h3>Favorite Website</h3>
+            <a href="https://developer.mozilla.org/" target="_blank" class="hover-link">MDN Web Docs</a>
+        </section>
+
+        <section class="contact">
+            <h3>Contact Me</h3>
+            <form id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+                <div class="form-group">
+                    <label for="classInput">Class:</label>
+                    <input type="text" id="classInput" name="classInput">
+                </div>
+                <div class="form-group">
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>
